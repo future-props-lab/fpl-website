@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "visual-workshop",
+    "title": "视觉创作工坊",
+    "description": "把角色、场景与故事，连成可创作的世界。",
+    "summary": "剧情、资产、分镜与视频生成",
+    "repository": "https://github.com/future-props-lab/visual-workshop"
+  },
+  {
+    "slug": "video-editor",
+    "title": "视频剪辑工坊",
+    "description": "把散落的镜头，剪成一段完整的故事。",
+    "summary": "多轨剪辑、精确编辑与成片导出",
+    "repository": "https://github.com/future-props-lab/video-editor"
+  },
+  {
+    "slug": "presentation-workshop",
+    "title": "演示工坊",
+    "description": "把想法，排成值得分享的演示。",
+    "summary": "原生编辑、信息表达与模板素材",
+    "repository": "https://github.com/future-props-lab/presentation-workshop"
+  },
+  {
+    "slug": "thought-workshop",
+    "title": "思绪工坊",
+    "description": "给零散的灵感，一个继续生长的地方。",
+    "summary": "知识库、富文本、表格与写作助手",
+    "repository": "https://github.com/future-props-lab/thought-workshop"
+  },
+  {
+    "slug": "galgame-workshop",
+    "title": "Galgame 工坊",
+    "description": "让角色开口，让选择长出不同的故事。",
+    "summary": "结构化剧情、叙事分支与角色演出",
+    "repository": "https://github.com/future-props-lab/galgame-workshop"
+  },
+  {
+    "slug": "audio-annotation",
+    "title": "录音标注工坊",
+    "description": "把一段录音，整理成用得上的每一句话。",
+    "summary": "波形切分、说话人标注与转录校对",
+    "repository": "https://github.com/future-props-lab/audio-annotation"
+  }
+]

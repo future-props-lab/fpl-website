@@ -1,0 +1,55 @@
+import Image from 'next/image';
+import { BookOpen, Layers3, Blocks, Code2, Sparkles, Film, PenTool, NotebookPen, AudioLines, Presentation, Clapperboard } from 'lucide-react';
+import workshops from '../src/data/workshops.json';
+
+const docs = (process.env.NEXT_PUBLIC_DOCS_URL || 'http://localhost:4322').replace(/\/$/, '');
+const icons = [Sparkles, Film, Presentation, NotebookPen, Clapperboard, AudioLines];
+
+export default function Home() {
+  return <>
+    <a className="skip-link" href="#main">跳到主要内容</a>
+    <header className="site-header">
+      <div className="header-inner">
+        <a className="brand" href="/" aria-label="未来道具研究所首页"><img src="/favicon.svg" width="32" height="32" alt="" /><span>未来道具研究所<small>FUTURE PROPS LAB</small></span></a>
+        <nav aria-label="主导航"><a href="#workshops">创作工坊</a><a href="#ecosystem">公共能力</a><a href={docs}>文档</a></nav>
+        <a className="github-link" href="https://github.com/future-props-lab" aria-label="GitHub 组织"><Code2 size={19} /><span>GitHub</span></a>
+      </div>
+    </header>
+    <main id="main">
+      <section className="hero wrap">
+        <div className="hero-copy">
+          <span className="eyebrow"><span className="tiny-mark">✳</span> 为创作者准备的开放工具箱</span>
+          <h1>让想法，<br /><span>成为作品。</span></h1>
+          <p>从一段文字、一张画面、一束声音出发。<br className="desktop-break" />在六个独立工坊里，把脑海中的世界慢慢做出来。</p>
+          <div className="actions"><a className="button primary" href="#workshops">找到你的工坊</a><a className="button secondary" href={`${docs}/docs/current/guides/quick-start/`}><BookOpen size={17} />阅读文档</a></div>
+          <div className="hero-note"><Code2 size={15} />源码开放<span>·</span>独立运行<span>·</span>自由组合</div>
+        </div>
+        <div className="hero-art">
+          <div className="art-label"><PenTool size={15} />从角色设定，到故事中的世界</div>
+          <Image src="/images/visual-workshop.webp" width={1678} height={941} priority alt="视觉工坊创作插画：角色设定、云端世界和雨夜列车场景" />
+          <div className="art-caption"><span>VISUAL WORKSHOP</span><span>给想象一个起点</span></div>
+        </div>
+      </section>
+      <div className="principles wrap"><span>为完整的创作过程而设计</span><div>文字与知识</div><div>角色与世界</div><div>镜头与声音</div><div>表达与分享</div></div>
+      <section className="section wrap" id="workshops">
+        <div className="section-heading"><div><span className="eyebrow">THE WORKSHOPS</span><h2>选一个工坊，开始创作。</h2></div><p>每个工坊专注一个创作环节。<br />可以单独使用，也可以按你的流程组合。</p></div>
+        <div className="workshop-grid">
+          {workshops.map((workshop, i) => { const Icon = icons[i]; return <article className="workshop" key={workshop.slug}>
+            <a className="workshop-visual" href={`${docs}/docs/current/workshops/${workshop.slug}/`} aria-label={`了解${workshop.title}`}><Image src={`/images/${workshop.slug}.webp`} width={1678} height={941} alt={`${workshop.title}创作主题插画`} /></a>
+            <div className="workshop-body"><div className="workshop-title"><Icon size={20} /><h3>{workshop.title}</h3></div><p>{workshop.description}</p><span className="workshop-summary">{workshop.summary}</span><div className="workshop-links"><a href={`${docs}/docs/current/workshops/${workshop.slug}/`}>了解与开始</a><a href={workshop.repository} aria-label={`${workshop.title}源码`}><Code2 size={15} />源码</a></div></div>
+          </article>; })}
+        </div>
+      </section>
+      <section className="ecosystem" id="ecosystem"><div className="wrap ecosystem-inner">
+        <div><span className="eyebrow">BETTER TOGETHER</span><h2>各自专注，<br />也能彼此连接。</h2><p>公共 Core 把模型、智能体、任务和素材能力带进工坊，让你把时间留给创作本身。</p><a className="text-link" href={`${docs}/docs/current/guides/core/`}>认识 FPL Core</a></div>
+        <div className="capabilities">
+          <article><Blocks /><div><h3>一套公共能力</h3><p>配置自己的模型供应商与编程智能体，在具体创作环节中调用。</p></div></article>
+          <article><Layers3 /><div><h3>每个工坊，独立运行</h3><p>选择需要的工具，保留各自的项目与业务数据，按公开流程交接素材。</p></div></article>
+          <article><Code2 /><div><h3>为继续扩展留出空间</h3><p>通过公开接口、MCP 与 Skill 组织工具，接入自己的创作流程。</p></div></article>
+        </div>
+      </div></section>
+      <section className="start-section wrap"><span className="eyebrow">YOUR NEXT IDEA STARTS HERE</span><h2>下一件作品，从这里开始。</h2><p>先选择一个工坊，跟着指南完成第一次运行。</p><div className="actions"><a className="button primary" href={`${docs}/docs/current/guides/quick-start/`}>快速开始</a><a className="button secondary" href="https://github.com/future-props-lab"><Code2 size={17} />探索源码</a></div></section>
+    </main>
+    <footer className="wrap site-footer"><div><strong>未来道具研究所</strong><p>Future Props Lab · 把灵感做成可以分享的作品。</p></div><div><a href={docs}>官方文档</a><a href="https://github.com/future-props-lab">GitHub</a><a href={`${docs}/docs/current/development/contributing/`}>参与建设</a></div></footer>
+  </>;
+}
