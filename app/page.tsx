@@ -50,6 +50,6 @@ export default function Home() {
       </div></section>
       <section className="start-section wrap"><span className="eyebrow">YOUR NEXT IDEA STARTS HERE</span><h2>下一件作品，从这里开始。</h2><p>先选择一个工坊，跟着指南完成第一次运行。</p><div className="actions"><a className="button primary" href={`${docs}/docs/current/guides/quick-start/`}>快速开始</a><a className="button secondary" href="https://github.com/future-props-lab"><Code2 size={17} />探索源码</a></div></section>
     </main>
-    <footer className="wrap site-footer"><div><strong>未来道具研究所</strong><p>Future Props Lab · 把灵感做成可以分享的作品。</p></div><div><a href={docs}>官方文档</a><a href="https://github.com/future-props-lab">GitHub</a><a href={`${docs}/docs/current/development/contributing/`}>参与建设</a></div></footer>
+    <footer className="wrap site-footer"><div><strong>未来道具研究所</strong><p>Future Props Lab · 把灵感做成可以分享的作品。</p></div><div><a href={docs}>官方文档</a><a href={`${docs}/docs/current/development/course/`}>架构课程</a><a href="https://github.com/future-props-lab">GitHub</a><a href={`${docs}/docs/current/development/contributing/`}>参与建设</a></div></footer>
   </>;
 }
