@@ -3,7 +3,7 @@ import { BookOpen, Layers3, Blocks, Code2, Sparkles, Film, PenTool, NotebookPen,
 import workshops from '../src/data/workshops.json';
 
 const docs = (process.env.NEXT_PUBLIC_DOCS_URL || 'http://localhost:4322').replace(/\/$/, '');
-const icons = [Sparkles, Film, Presentation, NotebookPen, Clapperboard, AudioLines];
+const icons: Record<string, typeof Sparkles> = { 'visual-workshop': Sparkles, 'video-editor': Film, 'presentation-workshop': Presentation, 'thought-workshop': NotebookPen, 'galgame-workshop': Clapperboard, 'audio-annotation': AudioLines };
 
 export default function Home() {
   return <>
@@ -34,7 +34,7 @@ export default function Home() {
       <section className="section wrap" id="workshops">
         <div className="section-heading"><div><span className="eyebrow">THE WORKSHOPS</span><h2>选一个工坊，开始创作。</h2></div><p>每个工坊专注一个创作环节。<br />可以单独使用，也可以按你的流程组合。</p></div>
         <div className="workshop-grid">
-          {workshops.map((workshop, i) => { const Icon = icons[i]; return <article className="workshop" key={workshop.slug}>
+          {workshops.map((workshop) => { const Icon = icons[workshop.slug] ?? Blocks; return <article className="workshop" key={workshop.slug}>
             <a className="workshop-visual" href={`${docs}/docs/current/workshops/${workshop.slug}/`} aria-label={`了解${workshop.title}`}><Image src={`/images/${workshop.slug}.webp`} width={1678} height={941} alt={`${workshop.title}创作主题插画`} /></a>
             <div className="workshop-body"><div className="workshop-title"><Icon size={20} /><h3>{workshop.title}</h3></div><p>{workshop.description}</p><span className="workshop-summary">{workshop.summary}</span><div className="workshop-links"><a href={`${docs}/docs/current/workshops/${workshop.slug}/`}>了解与开始</a><a href={workshop.repository} aria-label={`${workshop.title}源码`}><Code2 size={15} />源码</a></div></div>
           </article>; })}
