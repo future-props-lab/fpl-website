@@ -68,7 +68,7 @@ export default function Home() {
           <article><Code2 /><div><h3>为继续扩展留出空间</h3><p>在模型测试里查看任务历史。调用日志是否可用取决于当前服务。配置模型供应商和编程智能体，通过公开接口、MCP 与 Skill 接入自己的工具。</p></div></article>
         </div>
       </div></section>
-      <section className="start-section wrap"><span className="eyebrow">YOUR NEXT IDEA STARTS HERE</span><h2>下一件作品，从这里开始。</h2><p>跟着指南启动工坊，了解重新打开项目后怎样核对文件和任务。</p><div className="actions"><a className="button primary" href={docs.quickStart}>快速开始</a><a className="button secondary" href="https://github.com/future-props-lab"><Code2 size={17} />探索源码</a></div></section>
+      <section className="start-section wrap"><span className="eyebrow">YOUR NEXT IDEA STARTS HERE</span><h2>下一件作品，从这里开始。</h2><p>跟着指南启动工坊。遇到端口冲突时，先核对正在运行的工坊，保存手头的改动。</p><div className="actions"><a className="button primary" href={docs.quickStart}>快速开始</a><a className="button secondary" href="https://github.com/future-props-lab"><Code2 size={17} />探索源码</a></div></section>
     </main>
     <footer className="wrap site-footer"><div><strong>未来道具研究所</strong><p>Future Props Lab · 把灵感做成可以分享的作品。</p></div><div><a href={docs.home}>官方文档</a><a href={docs.course}>架构课程</a><a href="https://github.com/future-props-lab">GitHub</a><a href={docs.contributing}>参与建设</a></div></footer>
   </>;
