@@ -56,7 +56,7 @@ export default function Home() {
         </div>
       </section>
       <section className="ecosystem" id="ecosystem"><div className="wrap ecosystem-inner">
-        <div><span className="eyebrow">BETTER TOGETHER</span><h2>各自专注，<br />也能彼此连接。</h2><p>从剪辑到演示，选择颜色、确认操作和管理账号的方式都很熟悉。选用素材、给助手提供项目上下文时，各工坊仍负责检查自己的访问权限。</p><div className="actions"><a className="text-link" href={docs.core}>认识 FPL Core</a><a className="text-link" href={docs.components}>查看共用组件</a></div></div>
+        <div><span className="eyebrow">BETTER TOGETHER</span><h2>各自专注，<br />也能彼此连接。</h2><p>从剪辑到演示，选择颜色、确认操作和管理账号的方式都很熟悉。选用素材、给助手提供项目上下文时，各工坊仍负责检查自己的访问权限。</p><div className="actions"><a className="text-link" href={docs.core}>认识 FPL Core</a><a className="text-link" href={docs.components}>组件与接入说明</a></div></div>
         <div className="capabilities">
           <article><Blocks /><div><h3>在工坊里使用 AI 助手</h3><p>选择模型，引用页面元素，查看会话和任务进度。切换账号后，助手会停止跟踪原账号的任务。</p></div></article>
           <article><Layers3 /><div><h3>各自保存，安心切换</h3><p>六个工坊都能独立运行，各自保存项目。离开编辑页时，工坊会检查是否还有未保存的改动。</p></div></article>
