@@ -4,7 +4,7 @@
 
 ## 本地开发
 
-需要 Node.js 22+ 和 pnpm 12.15.0。
+需要 Node.js 22.6+ 和 pnpm 12.15.0。
 
 ```sh
 pnpm install --frozen-lockfile
@@ -15,20 +15,27 @@ pnpm dev
 
 ```sh
 pnpm check
-pnpm build
+pnpm build:local
 pnpm preview
 ```
 
-`out/` 为独立静态产物，可交给任意支持目录索引的静态托管服务。
+`pnpm check` 会检查工坊标识、图标、插画和链接。`pnpm build:local` 生成本地预览产物，允许文档地址指向本机。
+
+## 生产构建
+
+在托管平台或 `.env.production.local` 设置实际的 `NEXT_PUBLIC_SITE_URL` 与 `NEXT_PUBLIC_DOCS_URL`，再运行 `pnpm build`。文档地址填写站点根地址，若有部署子路径请保留，无需追加 `/docs/current/`。缺少文档地址、使用本机地址或附带凭据、查询参数、锚点时，生产构建会失败。
+
+`out/` 为独立静态产物，地址变更后需重新构建。
 
 ## 内容与配置
 
 - `app/page.tsx`：官网首页。
 - `app/globals.css`、`src/styles/tokens.css`：布局与品牌样式。
-- `src/data/workshops.json`：六工坊介绍及源码链接。
+- `src/data/workshops.json`：六工坊介绍、图标名称及源码链接。
+- `src/catalog.ts`：文档路径、工坊卡片数据与可选图标。
 - `public/images/`：独立保存的工坊插画，不依赖相邻目录。
 
-本地配置可参考 `.env.example` 创建 `.env.local`；部署前设置真实的 `NEXT_PUBLIC_SITE_URL` 与 `NEXT_PUBLIC_DOCS_URL` 后重新构建。默认 localhost 仅用于本地预览。
+本地配置可参考 `.env.example` 创建 `.env.development.local`。
 
 ## 内容来源
 

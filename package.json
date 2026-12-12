@@ -9,8 +9,10 @@
   },
   "scripts": {
     "dev": "next dev --hostname 127.0.0.1 --port 4321",
-    "check": "next typegen && tsc --noEmit",
-    "build": "next build",
+    "check": "next typegen && tsc --noEmit && pnpm test",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "build": "pnpm test && next build",
+    "build:local": "FPL_LOCAL_PREVIEW=1 pnpm build",
     "preview": "serve out --listen tcp://127.0.0.1:4321"
   },
   "dependencies": {
