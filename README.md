@@ -39,7 +39,7 @@ pnpm preview
 
 ## 内容来源
 
-文案依据 FPL 工作区及六工坊公开 README；插画取自工作区 `docs/images/readme/`，来源说明见[展示素材文档](https://github.com/future-props-lab/fpl-workspace/blob/main/docs/readme-media.md)。
+文案依据 FPL 工作区及六工坊公开 README。插画取自工作区 `docs/images/readme/`，来源说明见[展示素材文档](https://github.com/EmiyaredA/fpl-workspace/blob/main/docs/readme-media.md)。
 
 源码维护于公开仓库 [future-props-lab/fpl-website](https://github.com/future-props-lab/fpl-website)，静态网站尚未部署。框架选择与部署边界见 [项目说明](.agent-workbench/system/project.md)。
 

@@ -74,7 +74,11 @@ export default function Home() {
           <article><Users /><div><h3>把角色名单带到录音标注工坊</h3><p>从 Galgame 工坊导出角色名单，在录音标注工坊预览并导入，就能沿用角色名和主题色。两个工坊可以独立运行，交接时无需分享剧本。</p></div></article>
           <article><FolderOpen /><div><h3>跨项目选用素材</h3><p>在演示和思绪的文件管理中，按文稿或知识库查看引用的文件。要解除引用，请回到编辑器。视觉工坊可预览并导入其他项目的素材。新建设定卡并选用项目素材后，保存时会先在总文件库留下独立副本。遇到版本冲突，可保留草稿，对照最新卡片再修改。</p></div></article>
           <article><ImageDown /><div><h3>重新下载已保存的画面</h3><p>在视觉和剪辑工坊导出单帧时，如果弹窗提示项目已保存但下载未能启动，可以重新下载，无需再向项目添加一张图片。</p></div></article>
-          <article><Code2 /><div><h3>为继续扩展留出空间</h3><p>在模型测试里查看任务历史。调用日志是否可用取决于当前服务。配置模型供应商和编程智能体，通过公开接口、MCP 与 Skill 接入自己的工具。</p></div></article>
+          <article><Code2 /><div>
+            <h3>为继续扩展留出空间</h3>
+            <p>在模型测试里查看任务历史。调用日志是否可用取决于当前服务。配置模型供应商和编程智能体，通过公开接口、MCP 与 Skill 接入自己的工具。</p>
+            <p><a className="text-link" href={docs.workspace}>联合开发时如何核对工坊版本</a></p>
+          </div></article>
         </div>
       </div></section>
       <section className="start-section wrap"><span className="eyebrow">YOUR NEXT IDEA STARTS HERE</span><h2>下一件作品，从这里开始。</h2><p>跟着指南启动工坊。遇到端口冲突时，先核对正在运行的工坊，保存手头的改动。</p><div className="actions"><a className="button primary" href={docs.quickStart}>快速开始</a><a className="button secondary" href="https://github.com/future-props-lab"><Code2 size={17} />探索源码</a></div></section>

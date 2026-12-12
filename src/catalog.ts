@@ -30,6 +30,7 @@ export function docsLinks(address: string | undefined, production: boolean) {
     projectImport: current + '/guides/workflows/#如何导入工程包副本',
     knowledgeImport: workshop('thought-workshop') + '#从备份导入知识库',
     components: current + '/development/frontend-components/',
+    workspace: current + '/development/workspace/#核对工坊版本',
     core: current + '/guides/core/',
     course: current + '/development/course/',
     contributing: current + '/development/contributing/',
