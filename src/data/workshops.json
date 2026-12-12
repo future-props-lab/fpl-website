@@ -3,7 +3,7 @@
     "slug": "visual-workshop",
     "title": "视觉创作工坊",
     "description": "把角色、场景与故事，连成可创作的世界。",
-    "summary": "剧情、资产、分镜、视频生成与截帧",
+    "summary": "分镜、提示词与引用素材对比、视频生成与截帧",
     "repository": "https://github.com/future-props-lab/visual-workshop",
     "icon": "Sparkles"
   },
@@ -11,7 +11,7 @@
     "slug": "video-editor",
     "title": "视频剪辑工坊",
     "description": "把散落的镜头，剪成一段完整的故事。",
-    "summary": "多轨剪辑、精确编辑、单帧与成片导出",
+    "summary": "多轨剪辑、框选与合并片段、单帧与成片导出",
     "repository": "https://github.com/future-props-lab/video-editor",
     "icon": "Film"
   },
