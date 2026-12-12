@@ -59,7 +59,7 @@ export default function Home() {
         <div><span className="eyebrow">BETTER TOGETHER</span><h2>各自专注，<br />也能彼此连接。</h2><p>六个工坊共用工具栏。外观默认跟随系统，也可以手动切换明暗主题。选用素材、预览作品或给助手提供项目上下文时，各工坊仍负责检查自己的访问权限。切换账号后，素材列表会清除上个账号的选择。视觉和 Galgame 工坊的管理员可以在项目列表中添加或撤销官方标记。</p><div className="actions"><a className="text-link" href={docs.core}>认识 FPL Core</a><a className="text-link" href={docs.components}>组件与接入说明</a></div></div>
         <div className="capabilities">
           <article><Blocks /><div><h3>在工坊里使用 AI 助手</h3><p>配置模型连接，选择要带入对话的项目，引用页面元素、预览文本附件、下载文件并查看任务进度。切换账号后，助手会停止跟踪原账号的任务。</p></div></article>
-          <article><Layers3 /><div><h3>各自保存，安心切换</h3><p>六个工坊独立保存项目。通过项目预览找到作品，加载与素材传输都有状态反馈。离开前会检查未保存的改动，页面出错后也会先请你确认是否重新加载。视觉、剪辑和 Galgame 工坊还支持导入导出项目快照。</p></div></article>
+          <article><Layers3 /><div><h3>各自保存，安心切换</h3><p>六个工坊独立保存项目。通过项目预览找到作品，加载与素材传输都有状态反馈。关闭前会检查未保存的改动。多个窗口同时修改同一项目时，遇到冲突请先保留改动，核对最新版本。页面出错后可确认是否重新加载。视觉、剪辑和 Galgame 工坊还支持导入导出项目快照。</p></div></article>
           <article><ScanText /><div><h3>从剧本试排镜头</h3><p>在视觉工坊用本机规则试排场景和对白，或选择文本模型进行分析。等待中断后可以核对上次分析，无需重新提交。</p></div></article>
           <article><AudioLines /><div><h3>用已有录音开始标注</h3><p>从文件库选择录音，或上传新录音。上传中断时可以手动重试。如果已经提交创建请求，先到任务列表核对结果。</p></div></article>
           <article><Users /><div><h3>把角色名单带到录音标注工坊</h3><p>从 Galgame 工坊导出角色名单，在录音标注工坊预览并导入，就能沿用角色名和主题色。两个工坊可以独立运行，交接时无需分享剧本。</p></div></article>
