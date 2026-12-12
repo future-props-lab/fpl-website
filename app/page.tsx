@@ -56,7 +56,7 @@ export default function Home() {
         </div>
       </section>
       <section className="ecosystem" id="ecosystem"><div className="wrap ecosystem-inner">
-        <div><span className="eyebrow">BETTER TOGETHER</span><h2>各自专注，<br />也能彼此连接。</h2><p>从剪辑到演示，选择颜色、确认操作和管理账号的方式都很熟悉。选用素材、预览作品或给助手提供项目上下文时，各工坊仍负责检查自己的访问权限。视觉和 Galgame 工坊的管理员可以在项目列表中添加或撤销官方标记。</p><div className="actions"><a className="text-link" href={docs.core}>认识 FPL Core</a><a className="text-link" href={docs.components}>组件与接入说明</a></div></div>
+        <div><span className="eyebrow">BETTER TOGETHER</span><h2>各自专注，<br />也能彼此连接。</h2><p>六个工坊共用工具栏。外观默认跟随系统，也可以手动切换明暗主题。选用素材、预览作品或给助手提供项目上下文时，各工坊仍负责检查自己的访问权限。视觉和 Galgame 工坊的管理员可以在项目列表中添加或撤销官方标记。</p><div className="actions"><a className="text-link" href={docs.core}>认识 FPL Core</a><a className="text-link" href={docs.components}>组件与接入说明</a></div></div>
         <div className="capabilities">
           <article><Blocks /><div><h3>在工坊里使用 AI 助手</h3><p>配置模型连接，选择要带入对话的项目，引用页面元素并查看任务进度。切换账号后，助手会停止跟踪原账号的任务。</p></div></article>
           <article><Layers3 /><div><h3>各自保存，安心切换</h3><p>六个工坊都能独立运行，各自保存项目。通过项目预览找到作品，加载与素材传输都有状态反馈，离开编辑页时会检查未保存的改动。</p></div></article>
