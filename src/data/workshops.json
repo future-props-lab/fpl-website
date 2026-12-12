@@ -27,7 +27,7 @@
     "slug": "thought-workshop",
     "title": "思绪工坊",
     "description": "给零散的灵感，一个继续生长的地方。",
-    "summary": "知识库、富文本、表格与写作助手",
+    "summary": "知识库、表格跨标签页刷新与写作助手",
     "repository": "https://github.com/future-props-lab/thought-workshop",
     "icon": "NotebookPen"
   },
