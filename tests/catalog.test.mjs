@@ -16,6 +16,11 @@ test('开发使用本机文档，部署保留站点子路径', () => {
   assert.equal(docs.contributing, docs.home + '/docs/current/development/contributing/');
 });
 
+test('工程包和知识库备份分别指向对应指南，保留部署子路径和章节', () => {
+  assert.equal(docs.projectImport, docs.home + '/docs/current/guides/workflows/#如何导入工程包副本');
+  assert.equal(docs.knowledgeImport, docs.workshop('thought-workshop') + '#从备份导入知识库');
+});
+
 test('生产配置拒绝空值、本机地址和不适合拼接文档路径的 URL', () => {
   for (const url of [undefined, '', '/docs', 'file:///abc', 'http://localhost:4322',
     'http://localhost.', 'http://127.1', 'http://[::1]', 'http://0.0.0.0',

@@ -23,14 +23,17 @@ export function docsLinks(address: string | undefined, production: boolean) {
   }
   const home = url.href.replace(/\/+$/, '');
   const current = home + '/docs/current';
+  const workshop = (slug: string) => current + '/workshops/' + slug + '/';
   return {
     home,
     quickStart: current + '/guides/quick-start/',
+    projectImport: current + '/guides/workflows/#如何导入工程包副本',
+    knowledgeImport: workshop('thought-workshop') + '#从备份导入知识库',
     components: current + '/development/frontend-components/',
     core: current + '/guides/core/',
     course: current + '/development/course/',
     contributing: current + '/development/contributing/',
-    workshop: (slug: string) => current + '/workshops/' + slug + '/',
+    workshop,
   };
 }
 
