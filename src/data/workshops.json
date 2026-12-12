@@ -35,7 +35,7 @@
     "slug": "galgame-workshop",
     "title": "Galgame 工坊",
     "description": "让角色开口，让选择长出不同的故事。",
-    "summary": "结构化剧情、叙事分支与角色演出",
+    "summary": "对照章节角色和片段时长，编排叙事分支",
     "repository": "https://github.com/future-props-lab/galgame-workshop",
     "icon": "Clapperboard"
   },
