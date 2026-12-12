@@ -26,6 +26,7 @@ export function docsLinks(address: string | undefined, production: boolean) {
   return {
     home,
     quickStart: current + '/guides/quick-start/',
+    components: current + '/development/frontend-components/',
     core: current + '/guides/core/',
     course: current + '/development/course/',
     contributing: current + '/development/contributing/',

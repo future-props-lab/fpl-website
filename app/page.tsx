@@ -56,11 +56,11 @@ export default function Home() {
         </div>
       </section>
       <section className="ecosystem" id="ecosystem"><div className="wrap ecosystem-inner">
-        <div><span className="eyebrow">BETTER TOGETHER</span><h2>各自专注，<br />也能彼此连接。</h2><p>公共 Core 把模型、智能体、任务和素材能力带进工坊，让你把时间留给创作本身。</p><a className="text-link" href={docs.core}>认识 FPL Core</a></div>
+        <div><span className="eyebrow">BETTER TOGETHER</span><h2>各自专注，<br />也能彼此连接。</h2><p>从剪辑到演示，选择颜色、确认操作和管理账号的方式都很熟悉。选用素材、给助手提供项目上下文时，各工坊仍负责检查自己的访问权限。</p><div className="actions"><a className="text-link" href={docs.core}>认识 FPL Core</a><a className="text-link" href={docs.components}>查看共用组件</a></div></div>
         <div className="capabilities">
-          <article><Blocks /><div><h3>一套公共能力</h3><p>配置自己的模型供应商与编程智能体，在具体创作环节中调用。</p></div></article>
+          <article><Blocks /><div><h3>在工坊里使用 AI 助手</h3><p>选择模型，查看会话和任务进度。切换账号后，助手会停止跟踪原账号的任务。</p></div></article>
           <article><Layers3 /><div><h3>各自保存，安心切换</h3><p>六个工坊都能独立运行，各自保存项目。离开编辑页时，工坊会检查是否还有未保存的改动。</p></div></article>
-          <article><Code2 /><div><h3>为继续扩展留出空间</h3><p>通过公开接口、MCP 与 Skill 组织工具，接入自己的创作流程。</p></div></article>
+          <article><Code2 /><div><h3>为继续扩展留出空间</h3><p>配置模型供应商和编程智能体，通过公开接口、MCP 与 Skill 接入自己的工具。</p></div></article>
         </div>
       </div></section>
       <section className="start-section wrap"><span className="eyebrow">YOUR NEXT IDEA STARTS HERE</span><h2>下一件作品，从这里开始。</h2><p>先选择一个工坊，跟着指南完成第一次运行。</p><div className="actions"><a className="button primary" href={docs.quickStart}>快速开始</a><a className="button secondary" href="https://github.com/future-props-lab"><Code2 size={17} />探索源码</a></div></section>
