@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { BookOpen, Layers3, Blocks, Code2, PenTool, ImageDown, Users } from 'lucide-react';
+import { BookOpen, Layers3, Blocks, Code2, PenTool, ImageDown, Users, ScanText, AudioLines } from 'lucide-react';
 import workshops from '../src/data/workshops.json';
 import { docsLinks, workshopCards } from '../src/catalog';
 
@@ -60,9 +60,11 @@ export default function Home() {
         <div className="capabilities">
           <article><Blocks /><div><h3>在工坊里使用 AI 助手</h3><p>配置模型连接，选择要带入对话的项目，引用页面元素、预览文本附件并查看任务进度。切换账号后，助手会停止跟踪原账号的任务。</p></div></article>
           <article><Layers3 /><div><h3>各自保存，安心切换</h3><p>六个工坊独立保存项目。通过项目预览找到作品，加载与素材传输都有状态反馈。离开前会检查未保存的改动，页面出错后也会先请你确认是否重新加载。视觉、剪辑和 Galgame 工坊还支持导入导出项目快照。</p></div></article>
+          <article><ScanText /><div><h3>从剧本试排镜头</h3><p>在视觉工坊用本机规则试排场景和对白，或选择文本模型进行分析。等待中断后可以核对上次分析，无需重新提交。</p></div></article>
+          <article><AudioLines /><div><h3>用已有录音开始标注</h3><p>从文件库选择录音，或上传新录音。上传中断时可以手动重试。如果已经提交创建请求，先到任务列表核对结果。</p></div></article>
           <article><Users /><div><h3>把角色名单带到录音标注工坊</h3><p>从 Galgame 工坊导出角色名单，在录音标注工坊预览并导入，就能沿用角色名和主题色。两个工坊可以独立运行，交接时无需分享剧本。</p></div></article>
           <article><ImageDown /><div><h3>重新下载已保存的画面</h3><p>在视觉和剪辑工坊导出单帧时，如果弹窗提示项目已保存但下载未能启动，可以重新下载，无需再向项目添加一张图片。</p></div></article>
-          <article><Code2 /><div><h3>为继续扩展留出空间</h3><p>配置模型供应商和编程智能体，通过公开接口、MCP 与 Skill 接入自己的工具。</p></div></article>
+          <article><Code2 /><div><h3>为继续扩展留出空间</h3><p>在模型测试里查看任务历史。调用日志是否可用取决于当前服务。配置模型供应商和编程智能体，通过公开接口、MCP 与 Skill 接入自己的工具。</p></div></article>
         </div>
       </div></section>
       <section className="start-section wrap"><span className="eyebrow">YOUR NEXT IDEA STARTS HERE</span><h2>下一件作品，从这里开始。</h2><p>先选择一个工坊，跟着指南完成第一次运行。</p><div className="actions"><a className="button primary" href={docs.quickStart}>快速开始</a><a className="button secondary" href="https://github.com/future-props-lab"><Code2 size={17} />探索源码</a></div></section>
