@@ -75,7 +75,7 @@ export default function Home() {
           <article><FolderOpen /><div>
             <h3>选用和核对素材</h3>
             <p>在演示和思绪的文件管理中，按文稿或知识库查看引用的文件。要解除引用，请回到编辑器。视觉工坊可预览并导入其他项目的素材。新建设定卡并选用项目素材后，保存时会先在总文件库留下独立副本。遇到版本冲突，可保留草稿，对照最新卡片再修改。</p>
-            <p><a className="text-link" href={docs.galgameAssetImport}>Galgame 批量导入后如何核对素材</a></p>
+            <p><a className="text-link" href={docs.galgameAssetImport}>Galgame 上传后如何核对素材</a></p>
           </div></article>
           <article><ImageDown /><div><h3>重新下载已保存的画面</h3><p>在视觉和剪辑工坊导出单帧时，如果弹窗提示项目已保存但下载未能启动，可以重新下载，无需再向项目添加一张图片。</p></div></article>
           <article><Code2 /><div>
