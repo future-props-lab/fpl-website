@@ -62,12 +62,12 @@ export default function Home() {
           <article><Layers3 /><div>
             <h3>各自保存，安心切换</h3>
             <p>剪辑、思绪等工坊刷新最近项目失败时，可点「重新加载」。若登录已失效，请用原账号重新登录，先核对项目列表。在视觉、剪辑或 Galgame 工坊新建项目后没收到确认，可按原页面提示点「重试上次创建」。改名遇到冲突，核对最新版本再保存。</p>
-            <p><a className="text-link" href={docs.knowledgeImport}>思绪工坊如何从备份导入知识库</a></p>
+            <p><a className="text-link" href={docs.knowledgeImport}>思绪工坊如何导入备份、核对结果</a></p>
           </div></article>
           <article><FileArchive aria-hidden /><div>
             <h3>把工程包带到新设备</h3>
             <p>在视觉、剪辑或 Galgame 工坊点「导出项目快照」，把 ZIP 文件带到新设备。在导出它的工坊点「导入快照」。没看到完成提示时，先核对项目列表，避免重复创建副本。确认副本能正常编辑前，请保留原项目和 ZIP 文件。</p>
-            <p><a className="text-link" href={docs.projectImport}>查看工程包导入步骤</a></p>
+            <p><a className="text-link" href={docs.projectImport}>查看工程包导入步骤和项目文件夹常见问题</a></p>
           </div></article>
           <article><ScanText /><div><h3>从剧本试排镜头</h3><p>在视觉工坊用本机规则试排场景和对白，或选择文本模型进行分析。等待中断后可以核对上次分析，无需重新提交。</p></div></article>
           <article><AudioLines /><div><h3>用已有录音开始标注</h3><p>导入识别结果 JSON 时，选取或上传原录音，就能直接校对，无需再次识别。上传中断先查文件库，创建或导入中断先查任务列表。在原表单保留任务名称和录音重试，不会重复上传。删除标注任务后，录音原件仍保留。</p></div></article>
