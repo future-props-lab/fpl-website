@@ -31,6 +31,8 @@ pnpm preview
 
 DSH 工具接入的[操作说明职责](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/design/core/integrations/dsh-generation.mdx#运行时操作说明的职责)区分 Core 纯函数与宿主：公共步骤只整理已选操作的 schema 引用，本地规范、操作选择和授权仍由宿主负责。正式入口以 [Core 提供方说明](https://github.com/future-props-lab/fpl-core/blob/main/README.md#运行时操作说明)为准，不把说明生成视为工具执行或新增产品能力。
 
+连接器的[就绪与卸载指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/design/core/integrations/dsh-generation.mdx#连接器的就绪与卸载)说明公共探测和各工坊工具、仪表及授权的分工；卸载连接器不会停止工坊。剪辑的[片段头尾转场指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/video-editor.mdx#调整片段头尾的转场)说明音频淡化与画面效果各自的编辑入口。正式机制以 [Core 就绪观察说明](https://github.com/future-props-lab/fpl-core/blob/main/packages/js/runtime/dsh/README.md#应用就绪观察)和[剪辑提供方说明](https://github.com/future-props-lab/video-editor/blob/main/docs/usage-and-maintenance.md#片段头尾转场)为准。
+
 验收交付分别说明自动通过、证据齐全和人工认可。工作区的[验收人工审阅指南](https://github.com/EmiyaredA/fpl-workspace/blob/main/docs/acceptance-review.md)说明如何导出清单并核对逐项证据；导出不修改 `review` 状态，也不代表正式发布。实际证据保留在工作区 `.local/`，不随公开指南发布。
 
 ## 生产构建
