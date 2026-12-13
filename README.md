@@ -41,6 +41,8 @@ Galgame 的[独立对白头像指南](https://github.com/future-props-lab/fpl-do
 
 思绪的[多维表筛选与条件填色指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/thought-workshop.mdx#设置多维表筛选与条件填色)说明按字段选择条件和保存后核对；Galgame 的[声音指令指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/galgame-workshop.mdx#设置声音指令的淡入与淡出)说明播放淡入与停止淡出的编辑入口。字段和时长规则分别以[思绪](https://github.com/future-props-lab/thought-workshop/blob/main/docs/usage-and-maintenance.md#多维表的筛选与填色条件)、[Galgame 提供方说明](https://github.com/future-props-lab/galgame-workshop/blob/main/docs/usage-and-maintenance.md#声音指令的淡入与淡出)为准。
 
+录音任务切换时按[加载状态指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/audio-annotation.mdx#切换录音并核对加载状态)核对当前录音；Galgame 的[音频读取重试指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/galgame-workshop.mdx#音频读取失败后的显式重试)区分已有素材重播与配音生成；演示的[SVG 读取指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/presentation-workshop.mdx#svg-读取以最新选择为准)说明最新选择、预览与确认导入的顺序。正式行为分别以[录音](https://github.com/future-props-lab/audio-annotation/blob/main/docs/usage-and-maintenance.md#切换录音并核对加载状态)、[Galgame](https://github.com/future-props-lab/galgame-workshop/blob/main/docs/usage-and-maintenance.md#音频读取失败后的显式重试)及[演示提供方说明](https://github.com/future-props-lab/presentation-workshop/blob/main/docs/usage-and-maintenance.md#svg-读取以最新选择为准)为准。
+
 运行库去重与退役前，按[公开入口消费者核对说明](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/workspace.mdx#退役前核对公开入口的消费者)检查实际分发和包外使用范围。现有存储与交接入口以 [Core 提供方说明](https://github.com/future-props-lab/fpl-core/blob/main/packages/js/runtime/desktop/README.md#公开存储与交接入口)为准，不以仓内缺少生产引用推断公开接口已经退役。
 
 验收交付分别说明自动通过、证据齐全和人工认可。工作区的[验收人工审阅指南](https://github.com/EmiyaredA/fpl-workspace/blob/main/docs/acceptance-review.md)说明如何导出清单并核对逐项证据；导出不修改 `review` 状态，也不代表正式发布。实际证据保留在工作区 `.local/`，不随公开指南发布。
@@ -62,6 +64,12 @@ Galgame 的[独立对白头像指南](https://github.com/future-props-lab/fpl-do
 - `public/images/`：独立保存的工坊插画，不依赖相邻目录。
 
 本地配置可参考 `.env.example` 创建 `.env.development.local`。
+
+剪辑预览的[音频资源重放维护入口](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/video-components.mdx#预览音频资源重放)说明开发模式重放与实际卸载的边界，正式实现与回归由[剪辑提供方](https://github.com/future-props-lab/video-editor/blob/main/docs/preview-audio.md)维护。
+
+Core 的[模型调用日志开发入口](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/core-components.mdx#模型调用日志的展示模型)链接提供方私有展示模型与回归依据，供维护详情页时核对显示行为。
+
+思绪编辑器的[剪贴板图片编码维护入口](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/thought-components.mdx#剪贴板图片编码边界)区分字节转换与粘贴上传，具体范围见[提供方说明](https://github.com/future-props-lab/thought-workshop/blob/main/docs/clipboard-images.md)。
 
 ## 内容来源
 
