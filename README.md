@@ -29,6 +29,8 @@ pnpm preview
 
 联合开发指南也说明工作区的架构报告与基线比较。该命令仅报告重复候选和静态导入边界变化，不设置阻断，不代表本站启用了 CI 门禁；前端相同文件候选不能当作运行时调用图，仍需分别验证站点链接与构建。
 
+DSH 工具接入的[操作说明职责](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/design/core/integrations/dsh-generation.mdx#运行时操作说明的职责)区分 Core 纯函数与宿主：公共步骤只整理已选操作的 schema 引用，本地规范、操作选择和授权仍由宿主负责。正式入口以 [Core 提供方说明](https://github.com/future-props-lab/fpl-core/blob/main/README.md#运行时操作说明)为准，不把说明生成视为工具执行或新增产品能力。
+
 验收交付分别说明自动通过、证据齐全和人工认可。工作区的[验收人工审阅指南](https://github.com/EmiyaredA/fpl-workspace/blob/main/docs/acceptance-review.md)说明如何导出清单并核对逐项证据；导出不修改 `review` 状态，也不代表正式发布。实际证据保留在工作区 `.local/`，不随公开指南发布。
 
 ## 生产构建
