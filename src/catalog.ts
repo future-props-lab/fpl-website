@@ -31,7 +31,7 @@ export function docsLinks(address: string | undefined, production: boolean) {
     galgameAssetImport: workshop('galgame-workshop') + '#切换面板后核对上传的素材',
     knowledgeImport: workshop('thought-workshop') + '#从备份导入知识库',
     components: current + '/development/frontend-components/',
-    workspace: current + '/development/workspace/#核对工坊版本',
+    workspace: current + '/development/workspace/#验证改动',
     core: current + '/guides/core/',
     course: current + '/development/course/',
     contributing: current + '/development/contributing/',

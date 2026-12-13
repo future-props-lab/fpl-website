@@ -11,7 +11,7 @@ test('开发使用本机文档，部署保留站点子路径', () => {
   assert.equal(docs.home, 'https://docs.example.org/fpl');
   assert.equal(docs.quickStart, docs.home + '/docs/current/guides/quick-start/');
   assert.equal(docs.components, docs.home + '/docs/current/development/frontend-components/');
-  assert.equal(docs.workspace, docs.home + '/docs/current/development/workspace/#核对工坊版本');
+  assert.equal(docs.workspace, docs.home + '/docs/current/development/workspace/#验证改动');
   assert.equal(docs.core, docs.home + '/docs/current/guides/core/');
   assert.equal(docs.course, docs.home + '/docs/current/development/course/');
   assert.equal(docs.contributing, docs.home + '/docs/current/development/contributing/');

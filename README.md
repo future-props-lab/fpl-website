@@ -21,11 +21,15 @@ pnpm preview
 
 `pnpm check` 会检查工坊标识、图标、插画和链接。`pnpm build:local` 生成本地预览产物，允许文档地址指向本机。
 
+安装使用本仓库的锁文件，并核对 `pnpm-workspace.yaml` 的 `allowBuilds`。含安装脚本的依赖升级时，应检查许可是否覆盖已选版本，再冻结安装和重新构建；不要为跳过失败而放开所有依赖脚本。官网不运行工坊的专用 Python 引擎，相关独立环境准备见[联合开发指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/workspace.mdx)。
+
 ## 生产构建
 
 在托管平台或 `.env.production.local` 设置实际的 `NEXT_PUBLIC_SITE_URL` 与 `NEXT_PUBLIC_DOCS_URL`，再运行 `pnpm build`。文档地址填写站点根地址，若有部署子路径请保留，无需追加 `/docs/current/`。缺少文档地址、使用本机地址或附带凭据、查询参数、锚点时，生产构建会失败。
 
 `out/` 为独立静态产物，地址变更后需重新构建。
+
+源码更新、静态导出验证和对外部署分别记录。修改开发说明不代表新的正式安装包已发布；历史冻结参考也不能代替当前运行依赖的核对。
 
 ## 内容与配置
 
