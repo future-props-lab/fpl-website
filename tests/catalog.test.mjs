@@ -17,8 +17,9 @@ test('开发使用本机文档，部署保留站点子路径', () => {
   assert.equal(docs.contributing, docs.home + '/docs/current/development/contributing/');
 });
 
-test('工程包和知识库备份分别指向对应指南，保留部署子路径和章节', () => {
+test('工程包、素材和知识库备份分别指向对应指南，保留部署子路径和章节', () => {
   assert.equal(docs.projectImport, docs.home + '/docs/current/guides/workflows/#如何导入工程包副本');
+  assert.equal(docs.galgameAssetImport, docs.home + '/docs/current/workshops/galgame-workshop/#批量导入后核对素材');
   assert.equal(docs.knowledgeImport, docs.workshop('thought-workshop') + '#从备份导入知识库');
 });
 

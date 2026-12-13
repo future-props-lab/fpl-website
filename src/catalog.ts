@@ -28,6 +28,7 @@ export function docsLinks(address: string | undefined, production: boolean) {
     home,
     quickStart: current + '/guides/quick-start/',
     projectImport: current + '/guides/workflows/#如何导入工程包副本',
+    galgameAssetImport: workshop('galgame-workshop') + '#批量导入后核对素材',
     knowledgeImport: workshop('thought-workshop') + '#从备份导入知识库',
     components: current + '/development/frontend-components/',
     workspace: current + '/development/workspace/#核对工坊版本',
