@@ -25,6 +25,8 @@ pnpm preview
 
 联合开发指南也说明工作区的架构报告与基线比较。该命令仅报告重复候选和静态导入边界变化，不设置阻断，不代表本站启用了 CI 门禁；前端相同文件候选不能当作运行时调用图，仍需分别验证站点链接与构建。
 
+验收交付分别说明自动通过、证据齐全和人工认可。工作区的[验收人工审阅指南](https://github.com/EmiyaredA/fpl-workspace/blob/main/docs/acceptance-review.md)说明如何导出清单并核对逐项证据；导出不修改 `review` 状态，也不代表正式发布。实际证据保留在工作区 `.local/`，不随公开指南发布。
+
 ## 生产构建
 
 在托管平台或 `.env.production.local` 设置实际的 `NEXT_PUBLIC_SITE_URL` 与 `NEXT_PUBLIC_DOCS_URL`，再运行 `pnpm build`。文档地址填写站点根地址，若有部署子路径请保留，无需追加 `/docs/current/`。缺少文档地址、使用本机地址或附带凭据、查询参数、锚点时，生产构建会失败。

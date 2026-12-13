@@ -81,7 +81,7 @@ export default function Home() {
           <article><Code2 /><div>
             <h3>为继续扩展留出空间</h3>
             <p>在模型测试里查看任务历史。调用日志是否可用取决于当前服务。配置模型供应商和编程智能体，通过公开接口、MCP 与 Skill 接入自己的工具。</p>
-            <p><a className="text-link" href={docs.workspace}>联合开发时如何准备环境、检查架构与验证改动</a></p>
+            <p><a className="text-link" href={docs.workspace}>联合开发时如何准备环境、检查架构与审阅验收</a></p>
           </div></article>
         </div>
       </div></section>
