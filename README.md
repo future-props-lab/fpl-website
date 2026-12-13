@@ -37,6 +37,10 @@ DSH 工具接入的[操作说明职责](https://github.com/future-props-lab/fpl-
 
 Galgame 的[独立对白头像指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/galgame-workshop.mdx#为表情设置独立对白头像)说明表情的头像来源、已有图片选择和保存后核对，不把对白头像与舞台立绘混用。具体行为以 [Galgame 提供方说明](https://github.com/future-props-lab/galgame-workshop/blob/main/docs/usage-and-maintenance.md#角色表情的独立对白头像)为准。
 
+思绪的[多维表筛选与条件填色指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/thought-workshop.mdx#设置多维表筛选与条件填色)说明按字段选择条件和保存后核对；Galgame 的[声音指令指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/galgame-workshop.mdx#设置声音指令的淡入与淡出)说明播放淡入与停止淡出的编辑入口。字段和时长规则分别以[思绪](https://github.com/future-props-lab/thought-workshop/blob/main/docs/usage-and-maintenance.md#多维表的筛选与填色条件)、[Galgame 提供方说明](https://github.com/future-props-lab/galgame-workshop/blob/main/docs/usage-and-maintenance.md#声音指令的淡入与淡出)为准。
+
+运行库去重与退役前，按[公开入口消费者核对说明](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/workspace.mdx#退役前核对公开入口的消费者)检查实际分发和包外使用范围。现有存储与交接入口以 [Core 提供方说明](https://github.com/future-props-lab/fpl-core/blob/main/packages/js/runtime/desktop/README.md#公开存储与交接入口)为准，不以仓内缺少生产引用推断公开接口已经退役。
+
 验收交付分别说明自动通过、证据齐全和人工认可。工作区的[验收人工审阅指南](https://github.com/EmiyaredA/fpl-workspace/blob/main/docs/acceptance-review.md)说明如何导出清单并核对逐项证据；导出不修改 `review` 状态，也不代表正式发布。实际证据保留在工作区 `.local/`，不随公开指南发布。
 
 ## 生产构建
