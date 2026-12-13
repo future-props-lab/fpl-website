@@ -21,7 +21,7 @@ pnpm preview
 
 `pnpm check` 会检查工坊标识、图标、插画和链接。`pnpm build:local` 生成本地预览产物，允许文档地址指向本机。
 
-本站的 `build:local` 只选择本机跨站地址配置，不启用六工坊的本机品牌或个人 Amadeus 形象。官网使用本仓库保存的图标与展示插画；工坊品牌和截图来源的核对见[联合开发指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/workspace.mdx#核对本机品牌与截图来源)。
+本站的 `build:local` 只选择本机跨站地址配置，不启用六工坊的本机品牌或个人 Amadeus 形象。官网使用本仓库保存的图标与展示插画；工坊品牌和截图来源的核对见[联合开发指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/workspace.mdx#核对本机品牌与截图来源)，由各工坊声明所需素材的构建边界见[工坊构建指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/design/core/features/workshop-build.mdx)。
 
 安装使用本仓库的锁文件，并核对 `pnpm-workspace.yaml` 的 `allowBuilds`。含安装脚本的依赖升级时，应检查许可是否覆盖已选版本，再冻结安装和重新构建；不要为跳过失败而放开所有依赖脚本。官网不运行工坊的专用 Python 引擎，相关独立环境准备见[联合开发指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/workspace.mdx)。
 
