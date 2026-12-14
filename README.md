@@ -89,3 +89,5 @@ Core 的[模型调用日志开发入口](https://github.com/future-props-lab/fpl
 
 
 目录与文件归档说明见[目录导航](.agent-workbench/structure.md)。
+
+Galgame 的[切换素材试听指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/galgame-workshop.mdx#切换素材试听并核对状态)说明资源详情中的试听、暂停及切换后的状态核对；正式行为以[提供方说明](https://github.com/future-props-lab/galgame-workshop/blob/main/docs/usage-and-maintenance.md#切换素材试听并核对状态)为准。
