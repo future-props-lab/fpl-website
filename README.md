@@ -73,6 +73,8 @@ Core 的[模型调用日志开发入口](https://github.com/future-props-lab/fpl
 
 演示工坊的 [SVG 保存与导出指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/presentation-workshop.mdx#svg-导入后的保存与导出)说明确认导入、保存刷新与文稿/静态画面交付，具体能力以[提供方文档](https://github.com/future-props-lab/presentation-workshop/blob/main/docs/usage-and-maintenance.md#svg-导入后的保存与导出)为准。
 
+演示工坊的[文稿包跨工作区指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/presentation-workshop.mdx#文稿包跨工作区与-svg-检查)说明素材交付和渐变、蒙版检查；剪辑工坊的[保存失败处理](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/video-editor.mdx#保存失败时返回编辑)说明返回编辑与明确放弃的区别。桌面源码入口与正式安装包按[快速开始](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/guides/quick-start.mdx)分别核对。
+
 ## 内容来源
 
 文案依据 FPL 工作区及六工坊公开 README。插画取自工作区 `docs/images/readme/`，来源说明见[展示素材文档](https://github.com/EmiyaredA/fpl-workspace/blob/main/docs/readme-media.md)。
