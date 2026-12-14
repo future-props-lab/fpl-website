@@ -93,3 +93,5 @@ Core 的[模型调用日志开发入口](https://github.com/future-props-lab/fpl
 Galgame 的[切换素材试听指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/galgame-workshop.mdx#切换素材试听并核对状态)说明资源详情中的试听、暂停及切换后的状态核对；正式行为以[提供方说明](https://github.com/future-props-lab/galgame-workshop/blob/main/docs/usage-and-maintenance.md#切换素材试听并核对状态)为准。
 
 Galgame 的[切换对白与返回编辑指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/galgame-workshop.mdx#切换对白并返回编辑)说明下一句、当前配音及返回编辑时的声音核对，正式边界见[提供方说明](https://github.com/future-props-lab/galgame-workshop/blob/main/docs/usage-and-maintenance.md#切换对白并返回编辑)。
+
+Galgame 的[主音频定位与暂停指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/galgame-workshop.mdx#定位主音频并核对暂停)说明连续定位、当前播放和暂停的核对；正式行为以[提供方说明](https://github.com/future-props-lab/galgame-workshop/blob/main/docs/usage-and-maintenance.md#定位主音频并核对暂停)为准。
