@@ -75,6 +75,10 @@ Core 的[模型调用日志开发入口](https://github.com/future-props-lab/fpl
 
 演示工坊的[文稿包跨工作区指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/presentation-workshop.mdx#文稿包跨工作区与-svg-检查)说明素材交付和渐变、蒙版检查；剪辑工坊的[保存失败处理](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/video-editor.mdx#保存失败时返回编辑)说明返回编辑与明确放弃的区别。桌面源码入口与正式安装包按[快速开始](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/guides/quick-start.mdx)分别核对。
 
+桌面恢复请先核对[剪辑已保存版本与多窗口提示](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/video-editor.mdx#异常退出后核对已保存版本)；联动开发可查[原生媒体工具隔离验收](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/core-components.mdx#原生媒体工具的隔离验收)，执行结果与人工审阅分别记录。
+
+桌面共用说明已由 [Core 保存与任务恢复边界](https://github.com/future-props-lab/fpl-core/blob/main/docs/desktop-lifecycle.md)集中维护；[开发指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/core-components.mdx#保存屏障与任务恢复的边界)链接当前源码和回归，保存确认与任务完成分别核对。
+
 ## 内容来源
 
 文案依据 FPL 工作区及六工坊公开 README。插画取自工作区 `docs/images/readme/`，来源说明见[展示素材文档](https://github.com/EmiyaredA/fpl-workspace/blob/main/docs/readme-media.md)。
