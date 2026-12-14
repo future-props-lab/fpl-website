@@ -79,6 +79,8 @@ Core 的[模型调用日志开发入口](https://github.com/future-props-lab/fpl
 
 桌面共用说明已由 [Core 保存与任务恢复边界](https://github.com/future-props-lab/fpl-core/blob/main/docs/desktop-lifecycle.md)集中维护；[开发指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/core-components.mdx#保存屏障与任务恢复的边界)链接当前源码和回归，保存确认与任务完成分别核对。
 
+联动维护可从[验收输入与临时目录](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/core-components.mdx#验收输入与临时目录)核对提交快照、工作树、构建和候选包回执的边界；自动执行与人工认可分别记录。
+
 ## 内容来源
 
 文案依据 FPL 工作区及六工坊公开 README。插画取自工作区 `docs/images/readme/`，来源说明见[展示素材文档](https://github.com/EmiyaredA/fpl-workspace/blob/main/docs/readme-media.md)。
