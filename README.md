@@ -71,6 +71,8 @@ Core 的[模型调用日志开发入口](https://github.com/future-props-lab/fpl
 
 思绪编辑器的[剪贴板图片编码维护入口](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/thought-components.mdx#剪贴板图片编码边界)区分字节转换与粘贴上传，具体范围见[提供方说明](https://github.com/future-props-lab/thought-workshop/blob/main/docs/clipboard-images.md)。
 
+演示工坊的 [SVG 保存与导出指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/presentation-workshop.mdx#svg-导入后的保存与导出)说明确认导入、保存刷新与文稿/静态画面交付，具体能力以[提供方文档](https://github.com/future-props-lab/presentation-workshop/blob/main/docs/usage-and-maintenance.md#svg-导入后的保存与导出)为准。
+
 ## 内容来源
 
 文案依据 FPL 工作区及六工坊公开 README。插画取自工作区 `docs/images/readme/`，来源说明见[展示素材文档](https://github.com/EmiyaredA/fpl-workspace/blob/main/docs/readme-media.md)。
