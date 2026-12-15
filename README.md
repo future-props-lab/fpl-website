@@ -103,3 +103,5 @@ Galgame 的[背景音定位与停止指南](https://github.com/future-props-lab/
 演示的[模板画布命令与映射初始化](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/presentation-components.mdx#模板画布命令与映射初始化)说明模板设计器与纯模型的职责，操作核对见[提供方模板编辑说明](https://github.com/future-props-lab/presentation-workshop/blob/main/docs/template-editing.md)。
 
 演示模板的[内置素材维护说明](https://github.com/future-props-lab/presentation-workshop/blob/main/docs/template-editing.md#内置模板素材)记录独立构建中的原始图片与保存引用核对。
+
+[全项目剩余任务跟踪](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/workspace.mdx#跟踪全项目剩余任务)说明自动待办、人工待审与范围增量的计数；[独立资源目录刷新协调](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/resources-and-tasks.mdx#独立资源目录的刷新协调)链接资源库实时与静态读取的核对步骤。
