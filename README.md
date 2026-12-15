@@ -97,3 +97,5 @@ Galgame 的[切换对白与返回编辑指南](https://github.com/future-props-l
 Galgame 的[主音频定位与暂停指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/galgame-workshop.mdx#定位主音频并核对暂停)说明连续定位、当前播放和暂停的核对；正式行为以[提供方说明](https://github.com/future-props-lab/galgame-workshop/blob/main/docs/usage-and-maintenance.md#定位主音频并核对暂停)为准。
 
 Galgame 的[背景音定位与停止指南](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/workshops/galgame-workshop.mdx#核对背景音定位与停止)说明加载期间暂停、切换、停止和淡出的核对；正式行为以[提供方说明](https://github.com/future-props-lab/galgame-workshop/blob/main/docs/usage-and-maintenance.md#核对背景音定位与停止)为准。
+
+思绪的[剪贴板格式与HTML转换维护入口](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/thought-components.mdx#剪贴板格式与html转换)说明格式模型、DOM转换和实际粘贴协调器的职责；正式边界见[提供方说明](https://github.com/future-props-lab/thought-workshop/blob/main/docs/clipboard-images.md#剪贴板格式与html转换)。
