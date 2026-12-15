@@ -101,3 +101,5 @@ Galgame 的[背景音定位与停止指南](https://github.com/future-props-lab/
 思绪的[剪贴板格式与HTML转换维护入口](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/thought-components.mdx#剪贴板格式与html转换)说明格式模型、DOM转换和实际粘贴协调器的职责；正式边界见[提供方说明](https://github.com/future-props-lab/thought-workshop/blob/main/docs/clipboard-images.md#剪贴板格式与html转换)。
 
 演示的[模板画布命令与映射初始化](https://github.com/future-props-lab/fpl-docs/blob/main/content/docs/current/development/presentation-components.mdx#模板画布命令与映射初始化)说明模板设计器与纯模型的职责，操作核对见[提供方模板编辑说明](https://github.com/future-props-lab/presentation-workshop/blob/main/docs/template-editing.md)。
+
+演示模板的[内置素材维护说明](https://github.com/future-props-lab/presentation-workshop/blob/main/docs/template-editing.md#内置模板素材)记录独立构建中的原始图片与保存引用核对。
